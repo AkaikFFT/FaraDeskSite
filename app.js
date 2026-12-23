@@ -34,7 +34,7 @@ if (!reducedMotion.matches) {
         }
       }
     },{threshold:.12});
-    document.querySelectorAll('.section-heading,.feature-list,.install-layout,.steps,.security-copy,.end-inner').forEach(el=>{
+    document.querySelectorAll('.section-heading,.feature-list,.install-layout,.steps,.security-copy,.end-inner,.author-card').forEach(el=>{
       el.classList.add('reveal-ready');
       observer.observe(el);
     });

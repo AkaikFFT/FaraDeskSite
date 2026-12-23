@@ -24,3 +24,22 @@
 @keyframes shield-breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.035);opacity:1}}
 @media(max-width:680px){.hero-scene{inset:-2%;transform-origin:70% center}.petal:nth-child(n+9){display:none}}
 @media(prefers-reduced-motion:reduce){.hero-scene,.hero-inner>*,.eyebrow .dot,.eyebrow .dot:after,.security-visual svg{animation:none!important;transform:none!important;opacity:1!important}.petals{display:none!important}.reveal-ready{opacity:1!important;transform:none!important}.eyebrow .dot:after{display:none}.feature-list article:hover,.steps article:hover,.button:hover{transform:none!important}}
+
+/* Author — a small showcase, matching the existing Japanese theme. */
+.author-section{padding:76px 0 64px}
+.author-section .section-heading{margin-bottom:26px}
+.author-card{position:relative;border:1px solid #55415b;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#252036,#181a2b 62%);box-shadow:0 20px 55px #07080f70;transition:box-shadow .3s ease,border-color .3s ease}
+.author-card:hover{border-color:#b486a3;box-shadow:0 20px 60px #efb6ca18}
+.author-art{display:block;position:relative;overflow:hidden;outline-offset:-4px}
+.author-art picture,.author-art img{display:block;width:100%;height:auto}
+.author-art img{transition:transform .65s cubic-bezier(.2,.7,.25,1)}
+.author-art:hover img{transform:scale(1.025)}
+.author-details{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:25px 28px}
+.author-label{display:flex;align-items:center;gap:8px;color:var(--pink);font-size:13px;font-weight:650;margin-bottom:7px}
+.author-dot{display:inline-block;width:7px;height:7px;border-radius:100%;background:#efb6ca;box-shadow:0 0 10px #efb6ca7a;animation:author-glow 2.8s ease-in-out infinite}
+.author-details h3{font-size:29px;margin:0 0 5px}
+.author-details p{color:var(--muted);max-width:570px}
+.author-links{display:flex;gap:9px;flex-shrink:0;flex-wrap:wrap}
+@keyframes author-glow{0%,100%{opacity:1;box-shadow:0 0 10px #efb6ca8a}50%{opacity:.52;box-shadow:0 0 2px #efb6ca50}}
+@media(max-width:680px){.author-section{padding:46px 0 38px}.author-details{padding:18px;flex-direction:column;align-items:flex-start;gap:15px}.author-details h3{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.author-dot{animation:none}.author-art:hover img{transform:none}}
