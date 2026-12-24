@@ -102,3 +102,5 @@
 @media(max-width:360px){.top{gap:5px;padding-inline:12px}.brand{font-size:18px;gap:6px}.brand>span:not(.mark){margin-left:-6px}.mark{width:28px;height:28px}.mark svg{width:18px}.head-actions{gap:5px}.langs button{min-width:32px;padding:6px}.github{font-size:11px;padding:6px 8px}.hero-inner{padding-inline:16px}.hero-facts{flex-direction:column;gap:7px}.container{width:calc(100% - 28px)}}
 @media(hover:none){.button:hover,.feature-list article:hover,.steps article:hover,.author-art:hover img{transform:none}}
 @media(max-width:360px){.top nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}.top nav a{font-size:13px;overflow-wrap:normal}}
+
+.install-links{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}.steps .language-note{margin-top:12px;font-size:13px}.platform small{overflow-wrap:anywhere}.platform span{min-width:0}

@@ -1,6 +1,6 @@
 # FaraDesk — Website / Сайт
 
-Двуязычный сайт проекта [FaraDesk](https://github.com/AkaikFFT/Faradesk): описание, установка для Linux, Windows и macOS, ссылки на релизы и безопасность.
+Двуязычный сайт проекта [FaraDesk](https://github.com/AkaikFFT/Faradesk): описание, установка для Ubuntu GNOME, Linux Hyprland, Windows x64, macOS Intel/Apple Silicon, ссылки на релизы и безопасность.
 
 ## Локальный запуск
 
@@ -12,7 +12,7 @@ python3 -m http.server 8000
 
 ## English
 
-Bilingual landing page for [FaraDesk](https://github.com/AkaikFFT/Faradesk), with installation guides, release downloads and security information.
+Bilingual landing page for [FaraDesk](https://github.com/AkaikFFT/Faradesk), with current release links, platform-specific quickstarts (Ubuntu GNOME, Linux Hyprland, Windows x64, macOS Intel/Apple Silicon) and security information.
 
 ## Local preview
 
